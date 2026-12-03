@@ -2650,28 +2650,28 @@
       "featured": [
         {
           "name": "Scorching Breath",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/664df6d65378378031e171d56d46303b.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/3f12c075cc4e1bcb9ba936e7d6134d55.png",
           "rarity": 5
         },
         {
           "name": "Grand Nocturne",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/613621260a37350fd699122b5248fb94.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/968c75109ee1d58fa2f8f62a1690b406.png",
           "rarity": 5
         },
         {
           "name": "Ten Ton Top",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/8137224bd0aaa50b4184a250c2ef263d.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/7329589ffec2aa57d29fbf82e5ad4dae.png",
           "rarity": 4
         },
         {
           "name": "Stampede Accident",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/713310942f914f3c048cb19c5e098300.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/ab56fffbecf61f94bde99fcb714778f2.png",
           "rarity": 4
         }
       ],
       "source_name": "Ennead API",
       "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-02T02:32:59.647Z",
+      "last_synced_at": "2026-12-03T07:23:27.112Z",
       "first_seen_at": "2026-11-20T20:22:25.980Z",
       "raw_source_id": "3.4-w_engine-14160.14166"
     },
@@ -2778,6 +2778,25 @@
       "last_synced_at": "2026-11-11T06:22:57.492Z",
       "first_seen_at": "2026-10-30T12:57:19.916Z",
       "raw_source_id": "104"
+    },
+    {
+      "id": "wuwa:event:50920",
+      "source_id": "kuro:wuwa",
+      "game_id": "wuwa",
+      "type": "event",
+      "title": "[Lollo Campaign: Groundwork] Featured Commission Event",
+      "start_at": "2026-12-03T02:00:00.000Z",
+      "end_at": "2026-12-16T19:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Singapore",
+      "region": "sea",
+      "status": "confirmed",
+      "source_name": "Kuro Games (ประกาศในเกม)",
+      "source_url": "https://wutheringwaves.kurogames.com/en/main/news/",
+      "last_synced_at": "2026-12-03T07:23:27.112Z",
+      "first_seen_at": "2026-12-03T07:23:27.112Z",
+      "image_url": "https://aki-gm-resources-back.aki-game.com/notice/image/wghVqmRIjiLlGSaX.jpg",
+      "raw_source_id": "50920"
     },
     {
       "id": "zenless:event:5000175",
@@ -2925,23 +2944,23 @@
       "featured": [
         {
           "name": "Gift of Stardust",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/2d84f8af7e2caa331a5adc70baa58b6c.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/c80ec48e6ef90f81dac4e5dd2c61a736.png",
           "rarity": 5
         },
         {
           "name": "Collision Potential",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/41c9a44dfe87b01f6797d953977ae146.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42862d25c38652b4b5217a7db27f4327.png",
           "rarity": 4
         },
         {
           "name": "Standard Blocking Technique",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/a86d82a3aabc3aa15a1afd2143246479.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e44cf99a0ba766de7e1074a374563c5b.png",
           "rarity": 4
         }
       ],
       "source_name": "Ennead API",
       "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-02T02:32:59.647Z",
+      "last_synced_at": "2026-12-03T07:23:27.112Z",
       "first_seen_at": "2026-12-02T02:32:59.647Z",
       "raw_source_id": "3.4-w_engine-14140"
     },
@@ -2983,7 +3002,7 @@
       "game_id": "zenless",
       "type": "banner",
       "subtype": "w_engine",
-      "title": "W-Engine Channel: Collision Potential / Standard Blocking Technique",
+      "title": "W-Engine Channel: A Thousand Silken Threads",
       "start_at": "2027-01-01T04:00:00.000Z",
       "end_at": "2027-01-21T06:59:59.000Z",
       "all_day": false,
@@ -2993,19 +3012,24 @@
       "version": "3.4~3.5",
       "featured": [
         {
+          "name": "A Thousand Silken Threads",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e4264bb9ba07b5d040967168edb81d17.png",
+          "rarity": 5
+        },
+        {
           "name": "Collision Potential",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/41c9a44dfe87b01f6797d953977ae146.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42862d25c38652b4b5217a7db27f4327.png",
           "rarity": 4
         },
         {
           "name": "Standard Blocking Technique",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u6c4ne/a86d82a3aabc3aa15a1afd2143246479.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e44cf99a0ba766de7e1074a374563c5b.png",
           "rarity": 4
         }
       ],
       "source_name": "Ennead API",
       "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-02T02:32:59.647Z",
+      "last_synced_at": "2026-12-03T07:23:27.112Z",
       "first_seen_at": "2026-12-02T02:32:59.647Z",
       "raw_source_id": "3.4~3.5-w_engine-14165"
     },
