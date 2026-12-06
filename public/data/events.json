@@ -2799,6 +2799,25 @@
       "raw_source_id": "50920"
     },
     {
+      "id": "wuwa:event:50917",
+      "source_id": "kuro:wuwa",
+      "game_id": "wuwa",
+      "type": "event",
+      "title": "[Whither the Wind] Limited-Time Login Event",
+      "start_at": "2026-12-06T20:00:00.000Z",
+      "end_at": "2026-12-20T19:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Singapore",
+      "region": "sea",
+      "status": "confirmed",
+      "source_name": "Kuro Games (ประกาศในเกม)",
+      "source_url": "https://wutheringwaves.kurogames.com/en/main/news/",
+      "last_synced_at": "2026-12-06T07:35:24.499Z",
+      "first_seen_at": "2026-12-06T07:35:24.499Z",
+      "image_url": "https://aki-gm-resources-back.aki-game.com/notice/image/YumiihQUPXfDuWMW.jpg",
+      "raw_source_id": "50917"
+    },
+    {
       "id": "zenless:event:5000175",
       "source_id": "ennead:zenless",
       "game_id": "zenless",
