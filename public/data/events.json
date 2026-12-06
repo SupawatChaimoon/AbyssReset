@@ -2799,6 +2799,25 @@
       "raw_source_id": "50920"
     },
     {
+      "id": "genshin:event:464",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "event",
+      "title": "Ley Line Overflow",
+      "start_at": "2026-12-06T20:00:00.000Z",
+      "end_at": "2026-12-13T19:59:59.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-06T20:32:47.029Z",
+      "first_seen_at": "2026-11-04T06:24:15.431Z",
+      "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/c/cc/Ley_Line_Overflow.png/revision/latest?cb=20220703201328",
+      "raw_source_id": "464"
+    },
+    {
       "id": "wuwa:event:50917",
       "source_id": "kuro:wuwa",
       "game_id": "wuwa",
@@ -3051,25 +3070,6 @@
       "last_synced_at": "2026-12-03T07:23:27.112Z",
       "first_seen_at": "2026-12-02T02:32:59.647Z",
       "raw_source_id": "3.4~3.5-w_engine-14165"
-    },
-    {
-      "id": "genshin:event:464",
-      "source_id": "ennead:genshin",
-      "game_id": "genshin",
-      "type": "event",
-      "title": "Ley Line Overflow",
-      "start_at": null,
-      "end_at": null,
-      "all_day": false,
-      "timezone": "Asia/Shanghai",
-      "region": "asia",
-      "status": "unverified",
-      "source_name": "Ennead API",
-      "source_url": "https://genshin.hoyoverse.com/en/news",
-      "last_synced_at": "2026-11-04T06:24:15.431Z",
-      "first_seen_at": "2026-11-04T06:24:15.431Z",
-      "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/c/cc/Ley_Line_Overflow.png/revision/latest?cb=20220703201328",
-      "raw_source_id": "464"
     }
   ]
 }
