@@ -2482,24 +2482,6 @@
       "raw_source_id": "50925"
     },
     {
-      "id": "zenless:endgame:3",
-      "source_id": "ennead:zenless",
-      "game_id": "zenless",
-      "type": "endgame",
-      "title": "Shiyu Defense",
-      "start_at": "2026-11-26T20:00:00.000Z",
-      "end_at": "2026-12-10T19:59:59.000Z",
-      "all_day": false,
-      "timezone": "Asia/Shanghai",
-      "region": "asia",
-      "status": "confirmed",
-      "source_name": "Ennead API",
-      "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-11-26T21:33:04.284Z",
-      "first_seen_at": "2026-10-15T03:42:04.054Z",
-      "raw_source_id": "3"
-    },
-    {
       "id": "genshin:event:468",
       "source_id": "ennead:genshin",
       "game_id": "genshin",
@@ -2854,6 +2836,24 @@
       "first_seen_at": "2026-12-02T02:32:59.647Z",
       "image_url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/51/Event_Speak_Your_Mind_Tea_Party%21.png/revision/latest?cb=20261207124211",
       "raw_source_id": "5000175"
+    },
+    {
+      "id": "zenless:endgame:3",
+      "source_id": "ennead:zenless",
+      "game_id": "zenless",
+      "type": "endgame",
+      "title": "Shiyu Defense",
+      "start_at": "2026-12-10T20:00:00.000Z",
+      "end_at": "2026-12-24T19:59:59.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "source_name": "Ennead API",
+      "source_url": "https://zenless.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-10T22:46:18.734Z",
+      "first_seen_at": "2026-10-15T03:42:04.054Z",
+      "raw_source_id": "3"
     },
     {
       "id": "starrail:event:289",
