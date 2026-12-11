@@ -2894,6 +2894,184 @@
       "raw_source_id": "1037"
     },
     {
+      "id": "starrail:banner:107",
+      "source_id": "ennead:starrail",
+      "game_id": "starrail",
+      "type": "banner",
+      "subtype": "character",
+      "title": "Character Event Warp: Robin • Summeretto",
+      "start_at": "2026-12-23T02:00:00.000Z",
+      "end_at": "2027-01-13T10:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "4.8",
+      "featured": [
+        {
+          "name": "Robin • Summeretto",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b8497b39c8e5f0e5a8ee56b30edfd81.png",
+          "rarity": 5
+        },
+        {
+          "name": "Natasha",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+          "rarity": 4
+        },
+        {
+          "name": "Pela",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+          "rarity": 4
+        },
+        {
+          "name": "Hanya",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://hsr.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-11T15:08:19.897Z",
+      "first_seen_at": "2026-12-11T15:08:19.897Z",
+      "raw_source_id": "107"
+    },
+    {
+      "id": "starrail:banner:108",
+      "source_id": "ennead:starrail",
+      "game_id": "starrail",
+      "type": "banner",
+      "subtype": "character",
+      "title": "Character Event Warp: Ellen / Astra Yao",
+      "start_at": "2026-12-23T02:00:00.000Z",
+      "end_at": "2027-01-31T19:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "4.8",
+      "featured": [
+        {
+          "name": "Ellen",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/c5b076a785620b7604fb3969d42006ab.png",
+          "rarity": 5
+        },
+        {
+          "name": "Astra Yao",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/1869d9fe44673dd2f6f0135a658a8023.png",
+          "rarity": 5
+        },
+        {
+          "name": "Natasha",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+          "rarity": 4
+        },
+        {
+          "name": "Pela",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+          "rarity": 4
+        },
+        {
+          "name": "Hanya",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://hsr.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-11T15:08:19.897Z",
+      "first_seen_at": "2026-12-11T15:08:19.897Z",
+      "raw_source_id": "108"
+    },
+    {
+      "id": "starrail:banner:109",
+      "source_id": "ennead:starrail",
+      "game_id": "starrail",
+      "type": "banner",
+      "subtype": "light_cone",
+      "title": "Light Cone Event Warp: No Shifts on Rainy Days / Shine Bright Like Her",
+      "start_at": "2026-12-23T02:00:00.000Z",
+      "end_at": "2027-01-31T19:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "4.8",
+      "featured": [
+        {
+          "name": "No Shifts on Rainy Days",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/0b2e08f6e3d8c55ac69becd6679c21be.png",
+          "rarity": 5
+        },
+        {
+          "name": "Shine Bright Like Her",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/d419a394cf6f45cc71f2927ee539ce43.png",
+          "rarity": 5
+        },
+        {
+          "name": "Make the World Clamor",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+          "rarity": 4
+        },
+        {
+          "name": "Resolution Shines As Pearls of Sweat",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+          "rarity": 4
+        },
+        {
+          "name": "Concert for Two",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://hsr.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-11T15:08:19.897Z",
+      "first_seen_at": "2026-12-11T15:08:19.897Z",
+      "raw_source_id": "109"
+    },
+    {
+      "id": "starrail:banner:110",
+      "source_id": "ennead:starrail",
+      "game_id": "starrail",
+      "type": "banner",
+      "subtype": "light_cone",
+      "title": "Light Cone Event Warp: Rise and Sing",
+      "start_at": "2026-12-23T02:00:00.000Z",
+      "end_at": "2027-01-13T10:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "4.8",
+      "featured": [
+        {
+          "name": "Rise and Sing",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ae41e7a2e0ed025a4f162c8da96c584.png",
+          "rarity": 5
+        },
+        {
+          "name": "Make the World Clamor",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+          "rarity": 4
+        },
+        {
+          "name": "Resolution Shines As Pearls of Sweat",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+          "rarity": 4
+        },
+        {
+          "name": "Concert for Two",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://hsr.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-11T15:08:19.897Z",
+      "first_seen_at": "2026-12-11T15:08:19.897Z",
+      "raw_source_id": "110"
+    },
+    {
       "id": "zenless:event:5000177",
       "source_id": "ennead:zenless",
       "game_id": "zenless",
@@ -3071,6 +3249,90 @@
       "last_synced_at": "2026-12-03T07:23:27.112Z",
       "first_seen_at": "2026-12-02T02:32:59.647Z",
       "raw_source_id": "3.4~3.5-w_engine-14165"
+    },
+    {
+      "id": "starrail:banner:111",
+      "source_id": "ennead:starrail",
+      "game_id": "starrail",
+      "type": "banner",
+      "subtype": "character",
+      "title": "Character Event Warp: Aventurine • Waveflair",
+      "start_at": "2027-01-13T11:00:00.000Z",
+      "end_at": "2027-01-31T19:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "4.8",
+      "featured": [
+        {
+          "name": "Aventurine • Waveflair",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+          "rarity": 5
+        },
+        {
+          "name": "Natasha",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+          "rarity": 4
+        },
+        {
+          "name": "Pela",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+          "rarity": 4
+        },
+        {
+          "name": "Hanya",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://hsr.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-11T15:08:19.897Z",
+      "first_seen_at": "2026-12-11T15:08:19.897Z",
+      "raw_source_id": "111"
+    },
+    {
+      "id": "starrail:banner:112",
+      "source_id": "ennead:starrail",
+      "game_id": "starrail",
+      "type": "banner",
+      "subtype": "light_cone",
+      "title": "Light Cone Event Warp: Summer Rides the Surf",
+      "start_at": "2027-01-13T11:00:00.000Z",
+      "end_at": "2027-01-31T19:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "4.8",
+      "featured": [
+        {
+          "name": "Summer Rides the Surf",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7785430549efc872c80eaf92c36b674.png",
+          "rarity": 5
+        },
+        {
+          "name": "Make the World Clamor",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+          "rarity": 4
+        },
+        {
+          "name": "Resolution Shines As Pearls of Sweat",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+          "rarity": 4
+        },
+        {
+          "name": "Concert for Two",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://hsr.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-11T15:08:19.897Z",
+      "first_seen_at": "2026-12-11T15:08:19.897Z",
+      "raw_source_id": "112"
     }
   ]
 }
