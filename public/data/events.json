@@ -2913,6 +2913,182 @@
       "raw_source_id": "1037"
     },
     {
+      "id": "genshin:endgame:2f6ee666e13d",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "endgame",
+      "title": "Abyssal Moon Spire",
+      "start_at": "2026-12-15T20:00:00.000Z",
+      "end_at": "2027-01-15T19:59:59.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z"
+    },
+    {
+      "id": "genshin:banner:246",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "banner",
+      "subtype": "character",
+      "title": "Character Event Wish: Anastasya",
+      "start_at": "2026-12-15T23:00:00.000Z",
+      "end_at": "2027-01-05T09:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "7.3",
+      "featured": [
+        {
+          "name": "Anastasya",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/20546c8ac9640ef7a6028c7619670c73.png",
+          "rarity": 5
+        },
+        {
+          "name": "Alyosha",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/faa96b61235674d245e3134c4175f684.png",
+          "rarity": 4
+        },
+        {
+          "name": "Layla",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/523506069469ad5f09b79daf6ed3a285.png",
+          "rarity": 4
+        },
+        {
+          "name": "Sucrose",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/27ee1aba588f3e8e42800249fe1047e8.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "raw_source_id": "246"
+    },
+    {
+      "id": "genshin:banner:247",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "banner",
+      "subtype": "character",
+      "title": "Character Event Wish 2: Danica",
+      "start_at": "2026-12-15T23:00:00.000Z",
+      "end_at": "2027-01-05T09:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "7.3",
+      "featured": [
+        {
+          "name": "Danica",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/0f7dacc54bbdd8c7c7be3a81d383ef68.png",
+          "rarity": 5
+        },
+        {
+          "name": "Alyosha",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/faa96b61235674d245e3134c4175f684.png",
+          "rarity": 4
+        },
+        {
+          "name": "Layla",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/523506069469ad5f09b79daf6ed3a285.png",
+          "rarity": 4
+        },
+        {
+          "name": "Sucrose",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/27ee1aba588f3e8e42800249fe1047e8.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "raw_source_id": "247"
+    },
+    {
+      "id": "genshin:banner:248",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "banner",
+      "subtype": "weapon",
+      "title": "Weapon Event Wish: Silverdawn / Torrents of Spring",
+      "start_at": "2026-12-15T23:00:00.000Z",
+      "end_at": "2027-01-05T09:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "7.3",
+      "featured": [
+        {
+          "name": "Silverdawn",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/16afe78e6c6c74126f27372003b575d5.png",
+          "rarity": 5
+        },
+        {
+          "name": "Torrents of Spring",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/bd0c59964ed1ce800ff3a3b090c65458.png",
+          "rarity": 5
+        },
+        {
+          "name": "Breezeborne Refrain",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6ab31686/59eed844cf69781f41f9f9f733b1bc4b.png",
+          "rarity": 4
+        },
+        {
+          "name": "Lion's Roar",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/85dbd526e5a6d0f20af4d0253be63ac0.png",
+          "rarity": 4
+        },
+        {
+          "name": "Rainslasher",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/de1e307e1104fbf7c8f7a7ef5cb143e1.png",
+          "rarity": 4
+        },
+        {
+          "name": "Favonius Lance",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+          "rarity": 4
+        },
+        {
+          "name": "Sacrificial Fragments",
+          "image_url": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/807ae55311a3a8382194a656e214e7b1.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "raw_source_id": "248"
+    },
+    {
+      "id": "genshin:event:479",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "event",
+      "title": "The Forge Realm's Temper: Game of Wits",
+      "start_at": "2026-12-15T23:00:00.000Z",
+      "end_at": "2027-01-26T23:00:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "raw_source_id": "479"
+    },
+    {
       "id": "starrail:banner:107",
       "source_id": "ennead:starrail",
       "game_id": "starrail",
@@ -3352,6 +3528,123 @@
       "last_synced_at": "2026-12-11T15:08:19.897Z",
       "first_seen_at": "2026-12-11T15:08:19.897Z",
       "raw_source_id": "112"
+    },
+    {
+      "id": "genshin:event:473",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "event",
+      "title": "Overflowing Favor",
+      "start_at": null,
+      "end_at": null,
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "unverified",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/4/4e/Overflowing_Favor.png/revision/latest?cb=20250412222200",
+      "raw_source_id": "473"
+    },
+    {
+      "id": "genshin:event:474",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "event",
+      "title": "The Wind's Refrain, the Flower's Name",
+      "start_at": null,
+      "end_at": null,
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "unverified",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest?cb=20261204135518",
+      "description": "...Just when everyone thought the ordeal of the Hallowing was behind them, and they could finally relax and get some much-needed rest... A letter once again broke the peace of everyday life!",
+      "raw_source_id": "474"
+    },
+    {
+      "id": "genshin:event:475",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "event",
+      "title": "Stygian Onslaught",
+      "start_at": null,
+      "end_at": null,
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "unverified",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/4/41/Stygian_Onslaught.png/revision/latest?cb=20250623040614",
+      "description": "A strange Ley Line Disturbance has once again appeared, this time in Liyue's Sal Terrae. You must breach the depths of this unpredictable Domain, for only by defeating powerful foes can the turmoil be quelled... Of course, where danger awaits, so too do extraordinary treasures...",
+      "raw_source_id": "475"
+    },
+    {
+      "id": "genshin:event:476",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "event",
+      "title": "Strategic Planning: Insightful Inquiry",
+      "start_at": null,
+      "end_at": null,
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "unverified",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "description": "To hone the soldiers' skills and prepare them for increasingly unpredictable foes, the 1st Guards Grenadier Regiment is hosting a concise tactical seminar in Glupov...",
+      "raw_source_id": "476"
+    },
+    {
+      "id": "genshin:event:477",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "event",
+      "title": "A Study in Divergence",
+      "start_at": null,
+      "end_at": null,
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "unverified",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/5/50/A_Study_in_Divergence.png/revision/latest?cb=20261204135521",
+      "description": "Upon returning to Fontaine, you run into two old friends from the film industry who are researching a highly practical \"Graph Adversarial\" logic...",
+      "raw_source_id": "477"
+    },
+    {
+      "id": "genshin:event:478",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "event",
+      "title": "Heated Battle Mode: Automatic Artistry",
+      "start_at": null,
+      "end_at": null,
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "unverified",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "first_seen_at": "2026-12-16T08:34:55.961Z",
+      "description": "In The Cat's Tail, there will be a regularly scheduled event that uses special Heated Battle Mode rules.\\nRules for this period:\\nSelect characters specially dedicated to this mode to build a team and enhance them. Characters will automatically battle!",
+      "raw_source_id": "478"
     }
   ]
 }
