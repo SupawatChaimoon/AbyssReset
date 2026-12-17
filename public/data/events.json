@@ -2556,24 +2556,6 @@
       "raw_source_id": "5000174"
     },
     {
-      "id": "zenless:endgame:1",
-      "source_id": "ennead:zenless",
-      "game_id": "zenless",
-      "type": "endgame",
-      "title": "Deadly Assault",
-      "start_at": "2026-12-01T20:00:00.000Z",
-      "end_at": "2026-12-17T19:59:59.000Z",
-      "all_day": false,
-      "timezone": "Asia/Shanghai",
-      "region": "asia",
-      "status": "confirmed",
-      "source_name": "Ennead API",
-      "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-02T02:32:59.647Z",
-      "first_seen_at": "2026-10-15T03:42:04.054Z",
-      "raw_source_id": "1"
-    },
-    {
       "id": "zenless:banner:3.4-character-1601.1661",
       "source_id": "ennead:zenless",
       "game_id": "zenless",
@@ -3087,6 +3069,24 @@
       "last_synced_at": "2026-12-16T08:34:55.961Z",
       "first_seen_at": "2026-12-16T08:34:55.961Z",
       "raw_source_id": "479"
+    },
+    {
+      "id": "zenless:endgame:1",
+      "source_id": "ennead:zenless",
+      "game_id": "zenless",
+      "type": "endgame",
+      "title": "Deadly Assault",
+      "start_at": "2026-12-17T20:00:00.000Z",
+      "end_at": "2026-12-31T19:59:59.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "source_name": "Ennead API",
+      "source_url": "https://zenless.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-17T22:06:43.986Z",
+      "first_seen_at": "2026-10-15T03:42:04.054Z",
+      "raw_source_id": "1"
     },
     {
       "id": "starrail:banner:107",
