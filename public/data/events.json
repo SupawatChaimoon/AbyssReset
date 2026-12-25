@@ -3650,7 +3650,7 @@
       "game_id": "zenless",
       "type": "banner",
       "subtype": "character",
-      "title": "Exclusive Channel: Piper / Seth",
+      "title": "Exclusive Channel: Kafka",
       "start_at": "2027-01-01T04:00:00.000Z",
       "end_at": "2027-01-21T06:59:59.000Z",
       "all_day": false,
@@ -3659,6 +3659,11 @@
       "status": "confirmed",
       "version": "3.4~3.5",
       "featured": [
+        {
+          "name": "Kafka",
+          "image_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1651.png",
+          "rarity": 5
+        },
         {
           "name": "Piper",
           "image_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1281.png",
@@ -3672,7 +3677,7 @@
       ],
       "source_name": "Ennead API",
       "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-02T02:32:59.647Z",
+      "last_synced_at": "2026-12-25T06:01:22.513Z",
       "first_seen_at": "2026-12-02T02:32:59.647Z",
       "raw_source_id": "3.4~3.5-character-1651"
     },
