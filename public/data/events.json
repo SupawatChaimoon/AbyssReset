@@ -3776,6 +3776,85 @@
       "raw_source_id": "2029"
     },
     {
+      "id": "zenless:banner:3.5-character-1331.1671",
+      "source_id": "ennead:zenless",
+      "game_id": "zenless",
+      "type": "banner",
+      "subtype": "character",
+      "title": "Exclusive Channel: Cecilia / Vivian",
+      "start_at": "2027-01-13T01:00:00.000Z",
+      "end_at": "2027-02-03T03:59:59.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "3.5",
+      "featured": [
+        {
+          "name": "Cecilia",
+          "image_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1671.png",
+          "rarity": 5
+        },
+        {
+          "name": "Vivian",
+          "image_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1331.png",
+          "rarity": 5
+        },
+        {
+          "name": "Anton",
+          "image_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1111.png",
+          "rarity": 4
+        },
+        {
+          "name": "Corin",
+          "image_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1061.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://zenless.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-30T23:37:06.621Z",
+      "first_seen_at": "2026-12-30T23:37:06.621Z",
+      "raw_source_id": "3.5-character-1331.1671"
+    },
+    {
+      "id": "zenless:banner:3.5-w_engine-14133.14167",
+      "source_id": "ennead:zenless",
+      "game_id": "zenless",
+      "type": "banner",
+      "subtype": "w_engine",
+      "title": "W-Engine Channel: Silver Spiked Feathers",
+      "start_at": "2027-01-13T01:00:00.000Z",
+      "end_at": "2027-02-03T03:59:59.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "version": "3.5",
+      "featured": [
+        {
+          "name": "Silver Spiked Feathers",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/95c26ef31a2ec961d0a06a0b0aa35b8e.png",
+          "rarity": 5
+        },
+        {
+          "name": "Hell's Generator",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/3208a69ca154578f7fabc8291b5b4130.png",
+          "rarity": 4
+        },
+        {
+          "name": "Safe Household Saw",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/6ca64e77fab040b08868634a264c401c.png",
+          "rarity": 4
+        }
+      ],
+      "source_name": "Ennead API",
+      "source_url": "https://zenless.hoyoverse.com/en-us/news",
+      "last_synced_at": "2026-12-30T23:37:06.621Z",
+      "first_seen_at": "2026-12-30T23:37:06.621Z",
+      "raw_source_id": "3.5-w_engine-14133.14167"
+    },
+    {
       "id": "starrail:banner:111",
       "source_id": "ennead:starrail",
       "game_id": "starrail",
