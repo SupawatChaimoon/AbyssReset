@@ -3553,6 +3553,25 @@
       "raw_source_id": "3023"
     },
     {
+      "id": "wuwa:event:50984",
+      "source_id": "kuro:wuwa",
+      "game_id": "wuwa",
+      "type": "event",
+      "title": "[Traces of the Past] Leisure Event",
+      "start_at": "2026-12-30T20:00:00.000Z",
+      "end_at": "2027-01-13T19:59:00.000Z",
+      "all_day": false,
+      "timezone": "Asia/Singapore",
+      "region": "sea",
+      "status": "confirmed",
+      "source_name": "Kuro Games (ประกาศในเกม)",
+      "source_url": "https://wutheringwaves.kurogames.com/en/main/news/",
+      "last_synced_at": "2026-12-30T06:30:15.763Z",
+      "first_seen_at": "2026-12-30T06:30:15.763Z",
+      "image_url": "https://aki-gm-resources-back.aki-game.com/notice/image/tvBnCbSFfgprlSMO.jpg",
+      "raw_source_id": "50984"
+    },
+    {
       "id": "zenless:event:5000178",
       "source_id": "ennead:zenless",
       "game_id": "zenless",
@@ -3929,9 +3948,9 @@
       "status": "unverified",
       "source_name": "Ennead API",
       "source_url": "https://genshin.hoyoverse.com/en/news",
-      "last_synced_at": "2026-12-16T08:34:55.961Z",
+      "last_synced_at": "2026-12-30T06:30:15.763Z",
       "first_seen_at": "2026-12-16T08:34:55.961Z",
-      "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest?cb=20261204135518",
+      "image_url": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest?cb=20261229143412",
       "description": "...Just when everyone thought the ordeal of the Hallowing was behind them, and they could finally relax and get some much-needed rest... A letter once again broke the peace of everyday life!",
       "raw_source_id": "474"
     },
