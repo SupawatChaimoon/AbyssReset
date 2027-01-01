@@ -2614,28 +2614,28 @@
       "featured": [
         {
           "name": "Scorching Breath",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/3f12c075cc4e1bcb9ba936e7d6134d55.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/7d462b803360e74508e84ee6ff46c30d.png",
           "rarity": 5
         },
         {
           "name": "Grand Nocturne",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/968c75109ee1d58fa2f8f62a1690b406.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/316ff45887493f29a1a9b1d588e74985.png",
           "rarity": 5
         },
         {
           "name": "Ten Ton Top",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/7329589ffec2aa57d29fbf82e5ad4dae.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/b68f05780ef48c7f3e0bbbaab50499d4.png",
           "rarity": 4
         },
         {
           "name": "Stampede Accident",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/ab56fffbecf61f94bde99fcb714778f2.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/1c03d6db42b5ecd04fec398ca2a4b54a.png",
           "rarity": 4
         }
       ],
       "source_name": "Ennead API",
       "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-03T07:23:27.112Z",
+      "last_synced_at": "2027-01-01T06:56:44.945Z",
       "first_seen_at": "2026-11-20T20:22:25.980Z",
       "raw_source_id": "3.4-w_engine-14160.14166"
     },
@@ -3051,24 +3051,6 @@
       "last_synced_at": "2026-12-16T08:34:55.961Z",
       "first_seen_at": "2026-12-16T08:34:55.961Z",
       "raw_source_id": "479"
-    },
-    {
-      "id": "zenless:endgame:1",
-      "source_id": "ennead:zenless",
-      "game_id": "zenless",
-      "type": "endgame",
-      "title": "Deadly Assault",
-      "start_at": "2026-12-17T20:00:00.000Z",
-      "end_at": "2026-12-31T19:59:59.000Z",
-      "all_day": false,
-      "timezone": "Asia/Shanghai",
-      "region": "asia",
-      "status": "confirmed",
-      "source_name": "Ennead API",
-      "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-17T22:06:43.986Z",
-      "first_seen_at": "2026-10-15T03:42:04.054Z",
-      "raw_source_id": "1"
     },
     {
       "id": "genshin:event:477",
@@ -3592,6 +3574,41 @@
       "raw_source_id": "474"
     },
     {
+      "id": "genshin:endgame:a5aabe927675",
+      "source_id": "ennead:genshin",
+      "game_id": "genshin",
+      "type": "endgame",
+      "title": "Imaginarium Theater",
+      "start_at": "2026-12-31T20:00:00.000Z",
+      "end_at": "2027-01-31T19:59:59.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "source_name": "Ennead API",
+      "source_url": "https://genshin.hoyoverse.com/en/news",
+      "last_synced_at": "2027-01-01T06:56:44.945Z",
+      "first_seen_at": "2027-01-01T06:56:44.945Z"
+    },
+    {
+      "id": "zenless:endgame:1",
+      "source_id": "ennead:zenless",
+      "game_id": "zenless",
+      "type": "endgame",
+      "title": "Deadly Assault",
+      "start_at": "2026-12-31T20:00:00.000Z",
+      "end_at": "2027-01-14T19:59:59.000Z",
+      "all_day": false,
+      "timezone": "Asia/Shanghai",
+      "region": "asia",
+      "status": "confirmed",
+      "source_name": "Ennead API",
+      "source_url": "https://zenless.hoyoverse.com/en-us/news",
+      "last_synced_at": "2027-01-01T06:56:44.945Z",
+      "first_seen_at": "2026-10-15T03:42:04.054Z",
+      "raw_source_id": "1"
+    },
+    {
       "id": "zenless:event:5000178",
       "source_id": "ennead:zenless",
       "game_id": "zenless",
@@ -3663,23 +3680,23 @@
       "featured": [
         {
           "name": "Gift of Stardust",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/c80ec48e6ef90f81dac4e5dd2c61a736.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/e5a623a99e09b03ea1ebb225e589f501.png",
           "rarity": 5
         },
         {
           "name": "Collision Potential",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42862d25c38652b4b5217a7db27f4327.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/ea988f997428b4180ce23f4b40977209.png",
           "rarity": 4
         },
         {
           "name": "Standard Blocking Technique",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e44cf99a0ba766de7e1074a374563c5b.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/9fa7ff53aaa82754e2f137151d9743a0.png",
           "rarity": 4
         }
       ],
       "source_name": "Ennead API",
       "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-03T07:23:27.112Z",
+      "last_synced_at": "2027-01-01T06:56:44.945Z",
       "first_seen_at": "2026-12-02T02:32:59.647Z",
       "raw_source_id": "3.4-w_engine-14140"
     },
@@ -3737,23 +3754,23 @@
       "featured": [
         {
           "name": "A Thousand Silken Threads",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e4264bb9ba07b5d040967168edb81d17.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/862a2a880963d1fb694f6523bda1d4b9.png",
           "rarity": 5
         },
         {
           "name": "Collision Potential",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42862d25c38652b4b5217a7db27f4327.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/ea988f997428b4180ce23f4b40977209.png",
           "rarity": 4
         },
         {
           "name": "Standard Blocking Technique",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e44cf99a0ba766de7e1074a374563c5b.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/9fa7ff53aaa82754e2f137151d9743a0.png",
           "rarity": 4
         }
       ],
       "source_name": "Ennead API",
       "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-03T07:23:27.112Z",
+      "last_synced_at": "2027-01-01T06:56:44.945Z",
       "first_seen_at": "2026-12-02T02:32:59.647Z",
       "raw_source_id": "3.4~3.5-w_engine-14165"
     },
@@ -3854,23 +3871,23 @@
       "featured": [
         {
           "name": "Silver Spiked Feathers",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/95c26ef31a2ec961d0a06a0b0aa35b8e.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/0a99d37c5b6ae65d01ed7c1452a30d93.png",
           "rarity": 5
         },
         {
           "name": "Hell's Generator",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/3208a69ca154578f7fabc8291b5b4130.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/fba4887427c41244f5633c88bc78d958.png",
           "rarity": 4
         },
         {
           "name": "Safe Household Saw",
-          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/6ca64e77fab040b08868634a264c401c.png",
+          "image_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u82ase/76d3a8d6e4bcff9d6fabf40c0031d5ac.png",
           "rarity": 4
         }
       ],
       "source_name": "Ennead API",
       "source_url": "https://zenless.hoyoverse.com/en-us/news",
-      "last_synced_at": "2026-12-30T23:37:06.621Z",
+      "last_synced_at": "2027-01-01T06:56:44.945Z",
       "first_seen_at": "2026-12-30T23:37:06.621Z",
       "raw_source_id": "3.5-w_engine-14133.14167"
     },
